@@ -1,0 +1,67 @@
+MODULATORS — baseline (Pre) EEG vs chronicity (duration) & age
+Spearman rho; BH-FDR across the metric set per predictor/band.
+
+################ predictor: duration ################
+  ---- Mu band ----
+    AffectedERD      rho=-0.015 p=0.9417 (n=27)
+    IntactERD        rho=+0.110 p=0.5863 (n=27)
+    LateralityIndex  rho=+0.116 p=0.5653 (n=27)
+    InterHemPLV      rho=+0.184 p=0.3579 (n=27)
+    FDR-corrected:
+      AffectedERD      q=0.9417
+      IntactERD        q=0.7817
+      LateralityIndex  q=0.7817
+      InterHemPLV      q=0.7817
+
+  ---- Beta band ----
+    AffectedERD      rho=+0.005 p=0.9793 (n=27)
+    IntactERD        rho=+0.118 p=0.5570 (n=27)
+    LateralityIndex  rho=+0.297 p=0.1319 (n=27)
+    InterHemPLV      rho=-0.192 p=0.3370 (n=27)
+    FDR-corrected:
+      AffectedERD      q=0.9793
+      IntactERD        q=0.7426
+      LateralityIndex  q=0.5276
+      InterHemPLV      q=0.6741
+
+################ predictor: age ################
+  ---- Mu band ----
+    AffectedERD      rho=-0.264 p=0.1839 (n=27)
+    IntactERD        rho=-0.330 p=0.0927 (n=27)
+    LateralityIndex  rho=-0.047 p=0.8167 (n=27)
+    InterHemPLV      rho=+0.086 p=0.6699 (n=27)
+    FDR-corrected:
+      AffectedERD      q=0.3678
+      IntactERD        q=0.3678
+      LateralityIndex  q=0.8167
+      InterHemPLV      q=0.8167
+
+  ---- Beta band ----
+    AffectedERD      rho=-0.018 p=0.9300 (n=27)
+    IntactERD        rho=+0.076 p=0.7058 (n=27)
+    LateralityIndex  rho=+0.130 p=0.5181 (n=27)
+    InterHemPLV      rho=+0.052 p=0.7979 (n=27)
+    FDR-corrected:
+      AffectedERD      q=0.9300
+      IntactERD        q=0.9300
+      LateralityIndex  q=0.9300
+      InterHemPLV      q=0.9300
+
+################ EXPLORATORY subgroups (descriptive, small n) ################
+  basal_ganglia n=10 | brainstem n=9 | other/NA n=8
+  infarct n=22 | haemorrhage n=5
+
+  ---- Mu band (mean LI / AffERD / PLV) ----
+    basal_ganglia  LI=+0.001  AffERD=-0.448  PLV=0.332  (n=10)
+    brainstem      LI=+0.027  AffERD=-0.749  PLV=0.300  (n=9)
+    infarct        LI=-0.060  AffERD=-0.550  PLV=0.318  (n=22)
+    haemorrhage    LI=-0.083  AffERD=-0.476  PLV=0.339  (n=5)
+    [exploratory] BG vs brainstem LI: p=0.910
+
+  ---- Beta band (mean LI / AffERD / PLV) ----
+    basal_ganglia  LI=-0.159  AffERD=-1.019  PLV=0.296  (n=10)
+    brainstem      LI=-0.100  AffERD=-1.054  PLV=0.275  (n=9)
+    infarct        LI=-0.092  AffERD=-0.991  PLV=0.281  (n=22)
+    haemorrhage    LI=-0.170  AffERD=-0.911  PLV=0.295  (n=5)
+    [exploratory] BG vs brainstem LI: p=0.514
+

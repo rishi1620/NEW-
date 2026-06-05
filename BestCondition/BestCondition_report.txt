@@ -1,0 +1,154 @@
+
+================ CzCluster | Mu band ================
+Condition mean ERD (more negative = stronger):
+  Pre     : -0.302  (SEM 0.217)
+  IES     : -0.383  (SEM 0.191)
+  SES     : -0.634  (SEM 0.283)
+  Post    : -0.667  (SEM 0.278)
+  Follow  : -0.289  (SEM 0.338)
+  >> PARADIGM best: SES (-0.634)
+  --- PARADIGM axis (n=12) ---
+    Friedman p = 0.3679
+    Pre vs IES : t= 0.640  d= 0.185  p=0.5353  p_Holm=0.5353
+    Pre vs SES : t= 1.533  d= 0.442  p=0.1536  p_Holm=0.4608
+    IES vs SES : t= 1.233  d= 0.356  p=0.2434  p_Holm=0.4868
+  >> LONGITUDINAL best: Post (-0.667)
+  --- LONGITUDINAL axis (n=12) ---
+    Friedman p = 0.5580
+    Pre vs Post : t= 1.715  d= 0.495  p=0.1143  p_Holm=0.3429
+    Pre vs Follow : t=-0.064  d=-0.018  p=0.9503  p_Holm=0.9503
+    Post vs Follow : t=-1.685  d=-0.486  p=0.1202  p_Holm=0.3429
+{Error using <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('table', 'C:\Program Files\MATLAB\R2024b\toolbox\matlab\datatypes\tabular\@table\table.m', 86)" style="font-weight:bold">table</a> (<a href="matlab: opentoline('C:\Program Files\MATLAB\R2024b\toolbox\matlab\datatypes\tabular\@table\table.m',86,0)">line 86</a>)
+Incorrect number of arguments.
+
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('Regionwise', 'F:\Regionwise.m', 87)" style="font-weight:bold">Regionwise</a> (<a href="matlab: opentoline('F:\Regionwise.m',87,0)">line 87</a>)
+        rowT = table({reg},{band}, allConds{pIdx(bestPos)}, allConds{lIdx(bestPosL)}, ...
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Caused by:
+    You might have intended to create a one-row table with the character vector 'SES' as one of its variables. To store text data in a table, use a string
+    array or a cell array of character vectors rather than character arrays. Alternatively, create a cell array with one row, and convert that to a table
+    using CELL2TABLE.
+} 
+Regionwise
+5-condition subjects (n=12): 1   2   4   5   7   9  10  12  13  14  15  25
+
+================ CzCluster | Mu band ================
+Condition mean ERD (more negative = stronger):
+  Pre     : -0.302  (SEM 0.217)
+  IES     : -0.383  (SEM 0.191)
+  SES     : -0.634  (SEM 0.283)
+  Post    : -0.667  (SEM 0.278)
+  Follow  : -0.289  (SEM 0.338)
+  >> PARADIGM best: SES (-0.634)
+  --- PARADIGM axis (n=12) ---
+    Friedman p = 0.3679
+    Pre vs IES : t= 0.640  d= 0.185  p=0.5353  p_Holm=0.5353
+    Pre vs SES : t= 1.533  d= 0.442  p=0.1536  p_Holm=0.4608
+    IES vs SES : t= 1.233  d= 0.356  p=0.2434  p_Holm=0.4868
+  >> LONGITUDINAL best: Post (-0.667)
+  --- LONGITUDINAL axis (n=12) ---
+    Friedman p = 0.5580
+    Pre vs Post : t= 1.715  d= 0.495  p=0.1143  p_Holm=0.3429
+    Pre vs Follow : t=-0.064  d=-0.018  p=0.9503  p_Holm=0.9503
+    Post vs Follow : t=-1.685  d=-0.486  p=0.1202  p_Holm=0.3429
+{Error using <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('table', 'C:\Program Files\MATLAB\R2024b\toolbox\matlab\datatypes\tabular\@table\table.m', 86)" style="font-weight:bold">table</a> (<a href="matlab: opentoline('C:\Program Files\MATLAB\R2024b\toolbox\matlab\datatypes\tabular\@table\table.m',86,0)">line 86</a>)
+Incorrect number of arguments.
+
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('Regionwise', 'F:\Regionwise.m', 87)" style="font-weight:bold">Regionwise</a> (<a href="matlab: opentoline('F:\Regionwise.m',87,0)">line 87</a>)
+    rowT = table({reg},{band}, allConds{pIdx(bestPos)}, allConds{lIdx(bestPosL)}, ...
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Caused by:
+    You might have intended to create a one-row table with the character vector 'SES' as one of its variables. To store text data in a table, use a string
+    array or a cell array of character vectors rather than character arrays. Alternatively, create a cell array with one row, and convert that to a table
+    using CELL2TABLE.
+} 
+Regionwise
+5-condition subjects (n=12): 1   2   4   5   7   9  10  12  13  14  15  25
+
+================ CzCluster | Mu band ================
+Condition mean ERD (more negative = stronger):
+  Pre     : -0.302  (SEM 0.217)
+  IES     : -0.383  (SEM 0.191)
+  SES     : -0.634  (SEM 0.283)
+  Post    : -0.667  (SEM 0.278)
+  Follow  : -0.289  (SEM 0.338)
+  >> PARADIGM best: SES (-0.634)
+  --- PARADIGM axis (n=12) ---
+    Friedman p = 0.3679
+    Pre vs IES : t= 0.640  d= 0.185  p=0.5353  p_Holm=0.5353
+    Pre vs SES : t= 1.533  d= 0.442  p=0.1536  p_Holm=0.4608
+    IES vs SES : t= 1.233  d= 0.356  p=0.2434  p_Holm=0.4868
+  >> LONGITUDINAL best: Post (-0.667)
+  --- LONGITUDINAL axis (n=12) ---
+    Friedman p = 0.5580
+    Pre vs Post : t= 1.715  d= 0.495  p=0.1143  p_Holm=0.3429
+    Pre vs Follow : t=-0.064  d=-0.018  p=0.9503  p_Holm=0.9503
+    Post vs Follow : t=-1.685  d=-0.486  p=0.1202  p_Holm=0.3429
+
+================ CzCluster | Beta band ================
+Condition mean ERD (more negative = stronger):
+  Pre     : -1.182  (SEM 0.219)
+  IES     : -1.096  (SEM 0.242)
+  SES     : -1.212  (SEM 0.285)
+  Post    : -1.261  (SEM 0.216)
+  Follow  : -1.151  (SEM 0.251)
+  >> PARADIGM best: SES (-1.212)
+  --- PARADIGM axis (n=12) ---
+    Friedman p = 0.5580
+    Pre vs IES : t=-0.949  d=-0.274  p=0.3628  p_Holm=0.7257
+    Pre vs SES : t= 0.252  d= 0.073  p=0.8055  p_Holm=0.8055
+    IES vs SES : t= 1.256  d= 0.363  p=0.2351  p_Holm=0.7053
+  >> LONGITUDINAL best: Post (-1.261)
+  --- LONGITUDINAL axis (n=12) ---
+    Friedman p = 0.5580
+    Pre vs Post : t= 0.591  d= 0.171  p=0.5663  p_Holm=1.0000
+    Pre vs Follow : t=-0.207  d=-0.060  p=0.8398  p_Holm=1.0000
+    Post vs Follow : t=-0.902  d=-0.260  p=0.3862  p_Holm=1.0000
+
+================ FootMotor_Core | Mu band ================
+Condition mean ERD (more negative = stronger):
+  Pre     : -0.161  (SEM 0.218)
+  IES     : -0.150  (SEM 0.172)
+  SES     : -0.420  (SEM 0.269)
+  Post    : -0.473  (SEM 0.281)
+  Follow  : -0.216  (SEM 0.306)
+  >> PARADIGM best: SES (-0.420)
+  --- PARADIGM axis (n=12) ---
+    Friedman p = 0.7165
+    Pre vs IES : t=-0.080  d=-0.023  p=0.9379  p_Holm=0.9379
+    Pre vs SES : t= 1.105  d= 0.319  p=0.2928  p_Holm=0.7241
+    IES vs SES : t= 1.238  d= 0.357  p=0.2414  p_Holm=0.7241
+  >> LONGITUDINAL best: Post (-0.473)
+  --- LONGITUDINAL axis (n=12) ---
+    Friedman p = 0.5580
+    Pre vs Post : t= 1.149  d= 0.332  p=0.2749  p_Holm=0.8246
+    Pre vs Follow : t= 0.231  d= 0.067  p=0.8216  p_Holm=0.8246
+    Post vs Follow : t=-1.063  d=-0.307  p=0.3107  p_Holm=0.8246
+
+================ FootMotor_Core | Beta band ================
+Condition mean ERD (more negative = stronger):
+  Pre     : -1.174  (SEM 0.237)
+  IES     : -1.088  (SEM 0.288)
+  SES     : -1.300  (SEM 0.327)
+  Post    : -1.261  (SEM 0.231)
+  Follow  : -1.187  (SEM 0.294)
+  >> PARADIGM best: SES (-1.300)
+  --- PARADIGM axis (n=12) ---
+    Friedman p = 0.1738
+    Pre vs IES : t=-0.779  d=-0.225  p=0.4523  p_Holm=0.8765
+    Pre vs SES : t= 0.804  d= 0.232  p=0.4382  p_Holm=0.8765
+    IES vs SES : t= 1.694  d= 0.489  p=0.1184  p_Holm=0.3553
+  >> LONGITUDINAL best: Post (-1.261)
+  --- LONGITUDINAL axis (n=12) ---
+    Friedman p = 0.7165
+    Pre vs Post : t= 0.507  d= 0.146  p=0.6219  p_Holm=1.0000
+    Pre vs Follow : t= 0.074  d= 0.021  p=0.9420  p_Holm=1.0000
+    Post vs Follow : t=-0.489  d=-0.141  p=0.6344  p_Holm=1.0000
+          <strong>Region</strong>            <strong>Band</strong>      <strong>ParadigmBest</strong>    <strong>LongitudinalBest</strong>      <strong>Pre</strong>         <strong>IES</strong>         <strong>SES</strong>         <strong>Post</strong>       <strong>Follow</strong> 
+    <strong>__________________</strong>    <strong>________</strong>    <strong>____________</strong>    <strong>________________</strong>    <strong>________</strong>    <strong>________</strong>    <strong>________</strong>    <strong>________</strong>    <strong>________</strong>
+
+    {'CzCluster'     }    {'Mu'  }      {'SES'}           {'Post'}        -0.30236    -0.38309    -0.63392    -0.66651     -0.2893
+    {'CzCluster'     }    {'Beta'}      {'SES'}           {'Post'}         -1.1823     -1.0959     -1.2123     -1.2615     -1.1511
+    {'FootMotor_Core'}    {'Mu'  }      {'SES'}           {'Post'}        -0.16139    -0.14975    -0.42031    -0.47255    -0.21564
+    {'FootMotor_Core'}    {'Beta'}      {'SES'}           {'Post'}         -1.1737     -1.0884     -1.2997     -1.2614     -1.1872
+

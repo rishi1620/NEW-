@@ -1,0 +1,59 @@
+INTERVAL CONFOUND CHECK
+Q: do Pre->Post / Pre->Follow timing differences explain the longitudinal changes?
+Spearman rho between follow-up interval (days) and metric CHANGE.
+Pre->Post mean=18.9d (SD 8.9); Pre->Follow mean=61.6d (SD 18.8)
+
+################ Mu band ################
+  GlobalEff  | dPost~PrePost: rho=+0.133 p=0.544 (n=23) | dFollow~PreFollow: rho=+0.521 p=0.011 (n=23)
+  Strength   | dPost~PrePost: rho=+0.280 p=0.196 (n=23) | dFollow~PreFollow: rho=+0.391 p=0.065 (n=23)
+  PLV        | dPost~PrePost: rho=-0.068 p=0.758 (n=23) | dFollow~PreFollow: rho=+0.237 p=0.277 (n=23)
+  LI         | dPost~PrePost: rho=+0.196 p=0.369 (n=23) | dFollow~PreFollow: rho=+0.339 p=0.114 (n=23)
+
+################ Beta band ################
+  GlobalEff  | dPost~PrePost: rho=-0.082 p=0.709 (n=23) | dFollow~PreFollow: rho=+0.192 p=0.379 (n=23)
+  Strength   | dPost~PrePost: rho=-0.180 p=0.411 (n=23) | dFollow~PreFollow: rho=+0.088 p=0.690 (n=23)
+  PLV        | dPost~PrePost: rho=-0.592 p=0.003 (n=23) | dFollow~PreFollow: rho=-0.018 p=0.934 (n=23)
+  LI         | dPost~PrePost: rho=-0.285 p=0.187 (n=23) | dFollow~PreFollow: rho=+0.340 p=0.112 (n=23)
+
+--- FDR (Pre->Follow change ~ interval) ---
+  Mu    GlobalEff  q=0.087
+  Mu    Strength   q=0.228
+  Mu    PLV        q=0.443
+  Mu    LI         q=0.228
+  Beta  GlobalEff  q=0.506
+  Beta  Strength   q=0.788
+  Beta  PLV        q=0.934
+  Beta  LI         q=0.228
+
+INTERPRETATION:
+  If rho are small & non-significant -> longitudinal effects are NOT explained by
+  follow-up timing variability (timing is not a confound). If significant -> report
+  interval as covariate / discuss as recovery-window effect.
+INTERVAL CONFOUND / RECOVERY-WINDOW ANALYSIS
+Pre->Post 18.9+/-8.9 d ; Pre->Follow 61.6+/-18.8 d (range 35-100)
+
+################ Mu ################
+  GlobalEff  dPost~int: rho=+0.133 p=0.544 | dFollow~int: rho=+0.521 p=0.011
+  Strength   dPost~int: rho=+0.280 p=0.196 | dFollow~int: rho=+0.391 p=0.065
+  PLV        dPost~int: rho=-0.068 p=0.758 | dFollow~int: rho=+0.237 p=0.277
+  LI         dPost~int: rho=+0.196 p=0.369 | dFollow~int: rho=+0.339 p=0.114
+
+################ Beta ################
+  GlobalEff  dPost~int: rho=-0.082 p=0.709 | dFollow~int: rho=+0.192 p=0.379
+  Strength   dPost~int: rho=-0.180 p=0.411 | dFollow~int: rho=+0.088 p=0.690
+  PLV        dPost~int: rho=-0.592 p=0.003 | dFollow~int: rho=-0.018 p=0.934
+  LI         dPost~int: rho=-0.285 p=0.187 | dFollow~int: rho=+0.340 p=0.112
+
+--- FDR (Pre->Follow change ~ interval) ---
+  Mu    GlobalEff  q=0.087
+  Mu    Strength   q=0.228
+  Mu    PLV        q=0.443
+  Mu    LI         q=0.228
+  Beta  GlobalEff  q=0.506
+  Beta  Strength   q=0.788
+  Beta  PLV        q=0.934
+  Beta  LI         q=0.228
+
+INTERPRETATION: small/non-sig rho => effects NOT driven by follow-up timing.
+A positive rho for efficiency => network gains scale with recovery window
+(progressive reorganization), reported with caution (uncorrected).

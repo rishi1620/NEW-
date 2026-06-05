@@ -1,0 +1,43 @@
+INTER-HEMISPHERIC PLV (affected<->intact leg-motor), MI window
+Higher PLV = stronger inter-hemispheric phase coupling.
+
+================ Mu band ================
+  Pre     PLV=0.322 (SEM 0.007, n=27)
+  SES     PLV=0.328 (SEM 0.008, n=16)
+  IES     PLV=0.351 (SEM 0.012, n=16)
+  Post    PLV=0.322 (SEM 0.005, n=23)
+  Follow  PLV=0.345 (SEM 0.008, n=23)
+  -- LONGITUDINAL: Pre/Post/Follow --
+    means: Pre=0.316 Post=0.322 Follow=0.345 (n=23)
+    Friedman p=0.0705
+    Pre vs Post: t=-0.984 d=-0.205 p=0.3359
+    Pre vs Follow: t=-3.388 d=-0.706 p=0.0026
+    Post vs Follow: t=-3.283 d=-0.685 p=0.0034
+  -- PARADIGM: Pre/IES/SES --
+    means: Pre=0.317 IES=0.351 SES=0.328 (n=16)
+    Friedman p=0.0388
+    Pre vs IES: t=-3.273 d=-0.818 p=0.0051
+    Pre vs SES: t=-1.549 d=-0.387 p=0.1422
+    IES vs SES: t=2.120 d=0.530 p=0.0511
+  -- Pre PLV Training(0.317) vs Control(0.328): p=0.418 --
+
+================ Beta band ================
+  Pre     PLV=0.283 (SEM 0.005, n=27)
+  SES     PLV=0.275 (SEM 0.006, n=16)
+  IES     PLV=0.304 (SEM 0.012, n=16)
+  Post    PLV=0.280 (SEM 0.005, n=23)
+  Follow  PLV=0.294 (SEM 0.008, n=23)
+  -- LONGITUDINAL: Pre/Post/Follow --
+    means: Pre=0.279 Post=0.280 Follow=0.294 (n=23)
+    Friedman p=0.1542
+    Pre vs Post: t=-0.155 d=-0.032 p=0.8786
+    Pre vs Follow: t=-1.669 d=-0.348 p=0.1093
+    Post vs Follow: t=-1.843 d=-0.384 p=0.0788
+  -- PARADIGM: Pre/IES/SES --
+    means: Pre=0.284 IES=0.304 SES=0.275 (n=16)
+    Friedman p=0.1054
+    Pre vs IES: t=-1.850 d=-0.462 p=0.0841
+    Pre vs SES: t=1.361 d=0.340 p=0.1935
+    IES vs SES: t=2.407 d=0.602 p=0.0294
+  -- Pre PLV Training(0.284) vs Control(0.283): p=0.933 --
+

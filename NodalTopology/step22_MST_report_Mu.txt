@@ -1,0 +1,92 @@
+================ MST TOPOLOGY (Mu, full 40-ch) ================
+distance=inverse. Paradigm n=16, Longitudinal NaN-safe.
+
+-- LeafFraction --
+  Pre     : 0.3222 +/- 0.0446 (n=27)
+  SES     : 0.3187 +/- 0.0566 (n=16)
+  IES     : 0.3219 +/- 0.0364 (n=16)
+  Post    : 0.3065 +/- 0.0623 (n=23)
+  Follow  : 0.3380 +/- 0.0505 (n=23)
+   [paradigm]
+     IES vs Pre: t(15)=-0.13 p=0.9013 dz=-0.03 q=0.901
+     SES vs Pre: t(15)=-0.30 p=0.7691 dz=-0.07 q=0.901
+     IES vs SES: t(15)=+0.33 p=0.7435 dz=+0.08 q=0.901
+   [longitudinal]
+     Post vs Pre: t(22)=-1.06 p=0.3027 dz=-0.22 (n=23)
+     Follow vs Pre: t(22)=+1.39 p=0.1794 dz=+0.29 (n=23)
+     Follow vs Post: t(22)=+2.39 p=0.0257 dz=+0.50 (n=23)
+
+-- Diameter --
+  Pre     : 19.4444 +/- 3.2738 (n=27)
+  SES     : 19.7500 +/- 4.2505 (n=16)
+  IES     : 18.0000 +/- 2.4766 (n=16)
+  Post    : 19.0870 +/- 3.7648 (n=23)
+  Follow  : 18.5217 +/- 3.2033 (n=23)
+   [paradigm]
+     IES vs Pre: t(15)=-2.22 p=0.0425 dz=-0.55 q=0.064
+     SES vs Pre: t(15)=-0.06 p=0.9503 dz=-0.02 q=0.950
+     IES vs SES: t(15)=-2.24 p=0.0410 dz=-0.56 q=0.064
+   [longitudinal]
+     Post vs Pre: t(22)=-0.14 p=0.8891 dz=-0.03 (n=23)
+     Follow vs Pre: t(22)=-0.83 p=0.4138 dz=-0.17 (n=23)
+     Follow vs Post: t(22)=-0.68 p=0.5036 dz=-0.14 (n=23)
+
+-- BCmax --
+  Pre     : 0.6211 +/- 0.0495 (n=27)
+  SES     : 0.6355 +/- 0.0666 (n=16)
+  IES     : 0.6469 +/- 0.0419 (n=16)
+  Post    : 0.6259 +/- 0.0408 (n=23)
+  Follow  : 0.6262 +/- 0.0296 (n=23)
+   [paradigm]
+     IES vs Pre: t(15)=+1.24 p=0.2343 dz=+0.31 q=0.538
+     SES vs Pre: t(15)=+0.74 p=0.4692 dz=+0.19 q=0.538
+     IES vs SES: t(15)=+0.63 p=0.5378 dz=+0.16 q=0.538
+   [longitudinal]
+     Post vs Pre: t(22)=+0.38 p=0.7100 dz=+0.08 (n=23)
+     Follow vs Pre: t(22)=+0.47 p=0.6433 dz=+0.10 (n=23)
+     Follow vs Post: t(22)=+0.03 p=0.9792 dz=+0.01 (n=23)
+
+-- Kappa --
+  Pre     : 2.3001 +/- 0.0847 (n=27)
+  SES     : 2.3093 +/- 0.1488 (n=16)
+  IES     : 2.2949 +/- 0.0614 (n=16)
+  Post    : 2.2754 +/- 0.1003 (n=23)
+  Follow  : 2.3177 +/- 0.0752 (n=23)
+   [paradigm]
+     IES vs Pre: t(15)=-0.60 p=0.5543 dz=-0.15 q=0.964
+     SES vs Pre: t(15)=+0.05 p=0.9642 dz=+0.01 q=0.964
+     IES vs SES: t(15)=-0.47 p=0.6442 dz=-0.12 q=0.964
+   [longitudinal]
+     Post vs Pre: t(22)=-1.15 p=0.2627 dz=-0.24 (n=23)
+     Follow vs Pre: t(22)=+0.86 p=0.3991 dz=+0.18 (n=23)
+     Follow vs Post: t(22)=+2.11 p=0.0468 dz=+0.44 (n=23)
+
+-- TreeHierarchy --
+  Pre     : 0.2674 +/- 0.0399 (n=27)
+  SES     : 0.2571 +/- 0.0335 (n=16)
+  IES     : 0.2561 +/- 0.0329 (n=16)
+  Post    : 0.2510 +/- 0.0474 (n=23)
+  Follow  : 0.2768 +/- 0.0388 (n=23)
+   [paradigm]
+     IES vs Pre: t(15)=-0.86 p=0.4048 dz=-0.21 q=0.677
+     SES vs Pre: t(15)=-0.77 p=0.4514 dz=-0.19 q=0.677
+     IES vs SES: t(15)=-0.11 p=0.9110 dz=-0.03 q=0.911
+   [longitudinal]
+     Post vs Pre: t(22)=-1.27 p=0.2178 dz=-0.26 (n=23)
+     Follow vs Pre: t(22)=+1.19 p=0.2454 dz=+0.25 (n=23)
+     Follow vs Post: t(22)=+2.31 p=0.0308 dz=+0.48 (n=23)
+
+-- TreeEff --
+  Pre     : 0.2163 +/- 0.0115 (n=27)
+  SES     : 0.2170 +/- 0.0155 (n=16)
+  IES     : 0.2196 +/- 0.0090 (n=16)
+  Post    : 0.2156 +/- 0.0137 (n=23)
+  Follow  : 0.2183 +/- 0.0125 (n=23)
+   [paradigm]
+     IES vs Pre: t(15)=+0.98 p=0.3407 dz=+0.25 q=0.673
+     SES vs Pre: t(15)=+0.17 p=0.8660 dz=+0.04 q=0.866
+     IES vs SES: t(15)=+0.78 p=0.4490 dz=+0.19 q=0.673
+   [longitudinal]
+     Post vs Pre: t(22)=-0.45 p=0.6598 dz=-0.09 (n=23)
+     Follow vs Pre: t(22)=+0.45 p=0.6546 dz=+0.09 (n=23)
+     Follow vs Post: t(22)=+0.89 p=0.3836 dz=+0.19 (n=23)

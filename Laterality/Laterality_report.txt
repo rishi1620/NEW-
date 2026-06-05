@@ -1,0 +1,47 @@
+LATERALITY INDEX  (LI>0 affected/lesioned-hemi dominant; LI<0 intact/ipsilesional => reallocation)
+Affected-hemi ERD = contralesional-to-movement leg motor; intact = ipsilesional.
+
+================ Mu band ================
+Cond            LI   AffERD   IntERD   (n)
+Pre         -0.064   -0.536   -0.457   (27)
+SES          0.072   -1.002   -0.814   (16)
+IES          0.251   -0.837   -0.518   (16)
+Post        -0.111   -0.801   -0.699   (23)
+Follow      -0.047   -0.748   -0.564   (23)
+
+  -- LONGITUDINAL LI: Pre -> Post -> Follow --
+    means: Pre=-0.118  Post=-0.111  Follow=-0.047  (n=23)
+    Friedman p=0.0705
+    Pre vs Post: t=-0.054 d=-0.011 p=0.9571
+    Pre vs Follow: t=-0.548 d=-0.114 p=0.5891
+    Post vs Follow: t=-0.687 d=-0.143 p=0.4990
+  -- PARADIGM LI: Pre / IES / SES --
+    means: Pre=0.088  IES=0.251  SES=0.072  (n=16)
+    Friedman p=0.5698
+    Pre vs IES: t=-1.161 d=-0.290 p=0.2637
+    Pre vs SES: t=0.114 d=0.029 p=0.9106
+    IES vs SES: t=1.092 d=0.273 p=0.2919
+  -- Pre LI Training (0.088, n=16) vs Control (-0.285, n=11): p=0.049 --
+
+================ Beta band ================
+Cond            LI   AffERD   IntERD   (n)
+Pre         -0.106   -0.976   -1.202   (27)
+SES         -0.017   -1.172   -1.158   (16)
+IES         -0.017   -1.157   -1.169   (16)
+Post         0.009   -1.041   -1.119   (23)
+Follow      -0.067   -0.917   -1.029   (23)
+
+  -- LONGITUDINAL LI: Pre -> Post -> Follow --
+    means: Pre=-0.120  Post=0.009  Follow=-0.067  (n=23)
+    Friedman p=0.2598
+    Pre vs Post: t=-2.616 d=-0.546 p=0.0158
+    Pre vs Follow: t=-0.675 d=-0.141 p=0.5064
+    Post vs Follow: t=0.824 d=0.172 p=0.4186
+  -- PARADIGM LI: Pre / IES / SES --
+    means: Pre=-0.105  IES=-0.017  SES=-0.017  (n=16)
+    Friedman p=0.0681
+    Pre vs IES: t=-1.687 d=-0.422 p=0.1123
+    Pre vs SES: t=-1.092 d=-0.273 p=0.2922
+    IES vs SES: t=-0.002 d=-0.001 p=0.9983
+  -- Pre LI Training (-0.105, n=16) vs Control (-0.109, n=11): p=0.958 --
+

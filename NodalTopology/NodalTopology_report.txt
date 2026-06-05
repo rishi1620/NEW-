@@ -1,0 +1,103 @@
+NODAL TOPOLOGY (density-avg 10-50%). Hubs = high betweenness (connector) / degree (provincial).
+
+################ Mu band ################
+
+-- Local efficiency --
+  Pre=0.453 SES=0.459 IES=0.471 Post=0.462 Follow=0.463 
+    means: Pre=0.4434 IES=0.4714 SES=0.4590 (n=16)
+    Friedman p=0.0104
+    Pre vs IES: t=-3.404 d=-0.851 p=0.0039
+    Pre vs SES: t=-2.170 d=-0.543 p=0.0465
+    IES vs SES: t=2.039 d=0.510 p=0.0594
+    means: Pre=0.4506 Post=0.4624 Follow=0.4625 (n=23)
+    Friedman p=0.1241
+    Pre vs Post: t=-1.403 d=-0.293 p=0.1746
+    Pre vs Follow: t=-1.579 d=-0.329 p=0.1287
+    Post vs Follow: t=-0.016 d=-0.003 p=0.9877
+
+-- Modularity Q --
+  Pre=0.170 SES=0.165 IES=0.165 Post=0.171 Follow=0.168 
+    means: Pre=0.1687 IES=0.1653 SES=0.1648 (n=16)
+    Friedman p=0.7788
+    Pre vs IES: t=0.448 d=0.112 p=0.6606
+    Pre vs SES: t=0.617 d=0.154 p=0.5465
+    IES vs SES: t=0.053 d=0.013 p=0.9588
+
+-- Top connector hubs (betweenness), mean per condition --
+  Pre    : FC2(42) FC1(33) FC3(33) FC4(33) FCz(32) 
+  IES    : FC2(38) FC4(36) P5(35) FC1(33) F2(31) 
+  SES    : FC2(45) FC4(34) P5(34) FC1(33) F1(31) 
+  Post   : POz(42) FCz(34) FC2(31) FC1(31) FC4(31) 
+  Follow : FC4(40) POz(36) FC2(35) FCz(34) FC1(32) 
+
+-- Nodal betweenness: IES vs Pre (paired t, top increases) --
+  F5     dBC=+5.9  t=3.04 p=0.0084
+  P5     dBC=+8.1  t=2.33 p=0.0339
+  FC6    dBC=+8.3  t=1.75 p=0.1005
+  F3     dBC=+7.3  t=1.46 p=0.1650
+  FC4    dBC=+5.7  t=1.34 p=0.2001
+  CPz    dBC=+3.1  t=1.30 p=0.2143
+
+-- Nodal betweenness: SES vs Pre (paired t, top increases) --
+  P4     dBC=+5.3  t=1.93 p=0.0724
+  F3     dBC=+7.1  t=1.93 p=0.0730
+  P5     dBC=+7.3  t=1.85 p=0.0844
+  CPz    dBC=+3.7  t=1.43 p=0.1735
+  FC4    dBC=+3.7  t=1.29 p=0.2167
+  C1     dBC=+3.4  t=1.16 p=0.2647
+
+-- Hemisphere mean betweenness (aff vs int) --
+  Pre     aff=21.4 int=22.8 p=0.2944
+  IES     aff=21.0 int=23.3 p=0.0251
+  SES     aff=21.0 int=21.6 p=0.7169
+
+################ Beta band ################
+
+-- Local efficiency --
+  Pre=0.423 SES=0.431 IES=0.441 Post=0.432 Follow=0.428 
+    means: Pre=0.4213 IES=0.4411 SES=0.4311 (n=16)
+    Friedman p=0.2096
+    Pre vs IES: t=-2.742 d=-0.686 p=0.0151
+    Pre vs SES: t=-1.564 d=-0.391 p=0.1386
+    IES vs SES: t=1.607 d=0.402 p=0.1288
+    means: Pre=0.4215 Post=0.4321 Follow=0.4284 (n=23)
+    Friedman p=0.2001
+    Pre vs Post: t=-1.199 d=-0.250 p=0.2431
+    Pre vs Follow: t=-0.884 d=-0.184 p=0.3863
+    Post vs Follow: t=0.430 d=0.090 p=0.6717
+
+-- Modularity Q --
+  Pre=0.178 SES=0.177 IES=0.166 Post=0.178 Follow=0.166 
+    means: Pre=0.1811 IES=0.1665 SES=0.1770 (n=16)
+    Friedman p=0.0468
+    Pre vs IES: t=2.541 d=0.635 p=0.0226
+    Pre vs SES: t=0.640 d=0.160 p=0.5316
+    IES vs SES: t=-1.441 d=-0.360 p=0.1702
+
+-- Top connector hubs (betweenness), mean per condition --
+  Pre    : FC2(45) FC1(41) POz(40) F2(38) C3(36) 
+  IES    : POz(41) FC2(40) FC1(38) Fz(37) P4(33) 
+  SES    : FC2(49) FC1(47) Fz(39) CP3(37) FCz(36) 
+  Post   : Fz(42) FC1(40) POz(39) FC2(35) FCz(34) 
+  Follow : Fz(40) POz(40) FC4(38) FC1(37) FC2(36) 
+
+-- Nodal betweenness: IES vs Pre (paired t, top increases) --
+  P4     dBC=+9.1  t=3.79 p=0.0018
+  F5     dBC=+7.1  t=2.07 p=0.0558
+  FC5    dBC=+8.6  t=1.52 p=0.1486
+  F3     dBC=+5.5  t=1.42 p=0.1774
+  CP5    dBC=+8.0  t=1.32 p=0.2057
+  P3     dBC=+5.4  t=1.26 p=0.2259
+
+-- Nodal betweenness: SES vs Pre (paired t, top increases) --
+  CPz    dBC=+11.4  t=2.50 p=0.0244
+  P4     dBC=+6.1  t=2.17 p=0.0468
+  CP1    dBC=+8.3  t=2.00 p=0.0645
+  F5     dBC=+2.8  t=1.83 p=0.0878
+  CP3    dBC=+6.2  t=1.61 p=0.1280
+  C1     dBC=+5.5  t=1.56 p=0.1399
+
+-- Hemisphere mean betweenness (aff vs int) --
+  Pre     aff=22.1 int=21.0 p=0.2732
+  IES     aff=21.1 int=22.3 p=0.3254
+  SES     aff=21.7 int=22.1 p=0.6887

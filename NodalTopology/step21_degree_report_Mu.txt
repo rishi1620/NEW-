@@ -1,0 +1,27 @@
+================ DEGREE CENTRALITY (Mu band) ================
+Training group n=16
+
+-- Global degree per condition (mean +/- SD) --
+  Pre     : 6.8345 +/- 0.5383 (n=16)
+  SES     : 7.2448 +/- 0.3743 (n=16)
+  IES     : 7.3657 +/- 0.4092 (n=16)
+  Post    : 7.2437 +/- 0.3635 (n=12)
+  Follow  : 7.2803 +/- 0.3994 (n=12)
+
+-- Paired contrasts (global degree) + BH-FDR --
+  IES  vs Pre  : d=+0.5312 t(15)=+5.19 p=0.0001 dz=+1.30  q=0.0004 *
+  SES  vs Pre  : d=+0.4103 t(15)=+3.73 p=0.0020 dz=+0.93  q=0.0040 *
+  IES  vs SES  : d=+0.1209 t(15)=+1.72 p=0.1052 dz=+0.43  q=0.1052
+  Post vs Pre  : d=+0.4888 t(11)=+3.44 p=0.0055 dz=+0.99  q=0.0073 *
+
+-- Top 10 provincial hubs under IES --
+   1. F2     deg=10.7047
+   2. F4     deg=10.4137
+   3. Fz     deg=10.3699
+   4. AF4    deg=10.0018
+   5. FC2    deg=9.9692
+   6. F1     deg=9.7696
+   7. FC4    deg=9.4793
+   8. P5     deg=9.2005
+   9. PO5    deg=9.1100
+  10. PO3    deg=9.0330

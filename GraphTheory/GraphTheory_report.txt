@@ -1,0 +1,361 @@
+GRAPH-THEORY NETWORK METRICS (full 40-channel, weighted, density-averaged 10-50%)
+
+################ Mu band ################
+
+---- Strength ----
+  Pre     6.9380 (SEM 0.0926, n=27)
+  SES     7.2448 (SEM 0.0936, n=16)
+  IES     7.3657 (SEM 0.1023, n=16)
+  Post    7.2237 (SEM 0.0654, n=23)
+  Follow  7.2592 (SEM 0.0881, n=23)
+  -- LONGITUDINAL Pre/Post/Follow --
+    means: Pre=6.9145 Post=7.2237 Follow=7.2592 (n=23)
+    Friedman p=0.0191
+    Pre vs Post: t=-3.355 d=-0.700 p=0.0029
+    Pre vs Follow: t=-2.703 d=-0.564 p=0.0130
+    Post vs Follow: t=-0.383 d=-0.080 p=0.7051
+  -- PARADIGM Pre/IES/SES --
+    means: Pre=6.8345 IES=7.3657 SES=7.2448 (n=16)
+    Friedman p=0.0052
+    Pre vs IES: t=-5.189 d=-1.297 p=0.0001
+    Pre vs SES: t=-3.732 d=-0.933 p=0.0020
+    IES vs SES: t=1.724 d=0.431 p=0.1052
+
+---- Clustering ----
+  Pre     0.3606 (SEM 0.0067, n=27)
+  SES     0.3675 (SEM 0.0051, n=16)
+  IES     0.3782 (SEM 0.0068, n=16)
+  Post    0.3720 (SEM 0.0065, n=23)
+  Follow  0.3632 (SEM 0.0060, n=23)
+  -- LONGITUDINAL Pre/Post/Follow --
+    means: Pre=0.3599 Post=0.3720 Follow=0.3632 (n=23)
+    Friedman p=0.4378
+    Pre vs Post: t=-1.514 d=-0.316 p=0.1443
+    Pre vs Follow: t=-0.389 d=-0.081 p=0.7012
+    Post vs Follow: t=1.090 d=0.227 p=0.2874
+  -- PARADIGM Pre/IES/SES --
+    means: Pre=0.3540 IES=0.3782 SES=0.3675 (n=16)
+    Friedman p=0.0284
+    Pre vs IES: t=-2.794 d=-0.698 p=0.0136
+    Pre vs SES: t=-1.807 d=-0.452 p=0.0909
+    IES vs SES: t=1.690 d=0.422 p=0.1117
+
+---- PathLength ----
+  Pre     3.5755 (SEM 0.0609, n=27)
+  SES     3.3716 (SEM 0.0380, n=16)
+  IES     3.4030 (SEM 0.0581, n=16)
+  Post    3.4355 (SEM 0.0297, n=23)
+  Follow  3.4509 (SEM 0.0573, n=23)
+  -- LONGITUDINAL Pre/Post/Follow --
+    means: Pre=3.5908 Post=3.4355 Follow=3.4509 (n=23)
+    Friedman p=0.5682
+    Pre vs Post: t=2.123 d=0.443 p=0.0453
+    Pre vs Follow: t=1.369 d=0.285 p=0.1848
+    Post vs Follow: t=-0.262 d=-0.055 p=0.7956
+  -- PARADIGM Pre/IES/SES --
+    means: Pre=3.6402 IES=3.4030 SES=3.3716 (n=16)
+    Friedman p=0.0195
+    Pre vs IES: t=2.808 d=0.702 p=0.0133
+    Pre vs SES: t=3.125 d=0.781 p=0.0070
+    IES vs SES: t=0.565 d=0.141 p=0.5802
+
+---- GlobalEff ----
+  Pre     0.3461 (SEM 0.0052, n=27)
+  SES     0.3597 (SEM 0.0066, n=16)
+  IES     0.3626 (SEM 0.0067, n=16)
+  Post    0.3537 (SEM 0.0039, n=23)
+  Follow  0.3608 (SEM 0.0035, n=23)
+  -- LONGITUDINAL Pre/Post/Follow --
+    means: Pre=0.3453 Post=0.3537 Follow=0.3608 (n=23)
+    Friedman p=0.0191
+    Pre vs Post: t=-2.349 d=-0.490 p=0.0282
+    Pre vs Follow: t=-3.352 d=-0.699 p=0.0029
+    Post vs Follow: t=-2.162 d=-0.451 p=0.0418
+  -- PARADIGM Pre/IES/SES --
+    means: Pre=0.3419 IES=0.3626 SES=0.3597 (n=16)
+    Friedman p=0.0023
+    Pre vs IES: t=-4.345 d=-1.086 p=0.0006
+    Pre vs SES: t=-3.396 d=-0.849 p=0.0040
+    IES vs SES: t=0.977 d=0.244 p=0.3440
+
+---- SmallWorld ----
+  Pre     0.9601 (SEM 0.0018, n=27)
+  SES     0.9597 (SEM 0.0028, n=16)
+  IES     0.9571 (SEM 0.0028, n=16)
+  Post    0.9577 (SEM 0.0023, n=23)
+  Follow  0.9627 (SEM 0.0018, n=23)
+  -- LONGITUDINAL Pre/Post/Follow --
+    means: Pre=0.9606 Post=0.9577 Follow=0.9627 (n=23)
+    Friedman p=0.0191
+    Pre vs Post: t=1.812 d=0.378 p=0.0836
+    Pre vs Follow: t=-1.065 d=-0.222 p=0.2984
+    Post vs Follow: t=-2.419 d=-0.504 p=0.0243
+  -- PARADIGM Pre/IES/SES --
+    means: Pre=0.9598 IES=0.9571 SES=0.9597 (n=16)
+    Friedman p=0.3050
+    Pre vs IES: t=0.880 d=0.220 p=0.3927
+    Pre vs SES: t=0.025 d=0.006 p=0.9802
+    IES vs SES: t=-1.256 d=-0.314 p=0.2282
+
+---- Str_aff ----
+  Pre     6.8602 (SEM 0.1252, n=27)
+  SES     7.1433 (SEM 0.1510, n=16)
+  IES     7.2843 (SEM 0.1857, n=16)
+  Post    7.1151 (SEM 0.1006, n=23)
+  Follow  7.1182 (SEM 0.1172, n=23)
+  -- LONGITUDINAL Pre/Post/Follow --
+    means: Pre=6.8178 Post=7.1151 Follow=7.1182 (n=23)
+    Friedman p=0.4378
+    Pre vs Post: t=-2.067 d=-0.431 p=0.0507
+    Pre vs Follow: t=-2.257 d=-0.471 p=0.0343
+    Post vs Follow: t=-0.025 d=-0.005 p=0.9806
+  -- PARADIGM Pre/IES/SES --
+    means: Pre=6.8527 IES=7.2843 SES=7.1433 (n=16)
+    Friedman p=0.0874
+    Pre vs IES: t=-3.289 d=-0.822 p=0.0050
+    Pre vs SES: t=-2.540 d=-0.635 p=0.0227
+    IES vs SES: t=1.445 d=0.361 p=0.1691
+
+---- Str_int ----
+  Pre     7.0820 (SEM 0.1182, n=27)
+  SES     7.4367 (SEM 0.1537, n=16)
+  IES     7.6371 (SEM 0.1326, n=16)
+  Post    7.4051 (SEM 0.1054, n=23)
+  Follow  7.5035 (SEM 0.1186, n=23)
+  -- LONGITUDINAL Pre/Post/Follow --
+    means: Pre=7.0567 Post=7.4051 Follow=7.5035 (n=23)
+    Friedman p=0.0384
+    Pre vs Post: t=-2.068 d=-0.431 p=0.0506
+    Pre vs Follow: t=-2.447 d=-0.510 p=0.0228
+    Post vs Follow: t=-0.860 d=-0.179 p=0.3990
+  -- PARADIGM Pre/IES/SES --
+    means: Pre=6.8976 IES=7.6371 SES=7.4367 (n=16)
+    Friedman p=0.0002
+    Pre vs IES: t=-5.975 d=-1.494 p=0.0000
+    Pre vs SES: t=-3.616 d=-0.904 p=0.0025
+    IES vs SES: t=1.950 d=0.487 p=0.0701
+
+---- Clu_aff ----
+  Pre     0.3651 (SEM 0.0091, n=27)
+  SES     0.3685 (SEM 0.0092, n=16)
+  IES     0.3760 (SEM 0.0086, n=16)
+  Post    0.3668 (SEM 0.0076, n=23)
+  Follow  0.3651 (SEM 0.0073, n=23)
+  -- LONGITUDINAL Pre/Post/Follow --
+    means: Pre=0.3635 Post=0.3668 Follow=0.3651 (n=23)
+    Friedman p=0.5935
+    Pre vs Post: t=-0.324 d=-0.068 p=0.7490
+    Pre vs Follow: t=-0.147 d=-0.031 p=0.8848
+    Post vs Follow: t=0.198 d=0.041 p=0.8446
+  -- PARADIGM Pre/IES/SES --
+    means: Pre=0.3603 IES=0.3760 SES=0.3685 (n=16)
+    Friedman p=0.1441
+    Pre vs IES: t=-1.425 d=-0.356 p=0.1745
+    Pre vs SES: t=-1.003 d=-0.251 p=0.3318
+    IES vs SES: t=0.956 d=0.239 p=0.3540
+
+---- Clu_int ----
+  Pre     0.3658 (SEM 0.0075, n=27)
+  SES     0.3781 (SEM 0.0069, n=16)
+  IES     0.3910 (SEM 0.0090, n=16)
+  Post    0.3915 (SEM 0.0090, n=23)
+  Follow  0.3734 (SEM 0.0082, n=23)
+  -- LONGITUDINAL Pre/Post/Follow --
+    means: Pre=0.3661 Post=0.3915 Follow=0.3734 (n=23)
+    Friedman p=0.3092
+    Pre vs Post: t=-2.219 d=-0.463 p=0.0371
+    Pre vs Follow: t=-0.637 d=-0.133 p=0.5307
+    Post vs Follow: t=1.658 d=0.346 p=0.1116
+  -- PARADIGM Pre/IES/SES --
+    means: Pre=0.3567 IES=0.3910 SES=0.3781 (n=16)
+    Friedman p=0.0034
+    Pre vs IES: t=-4.190 d=-1.048 p=0.0008
+    Pre vs SES: t=-2.291 d=-0.573 p=0.0368
+    IES vs SES: t=1.863 d=0.466 p=0.0821
+
+---- Hemisphere strength asymmetry (aff vs int), per condition ----
+  Pre     aff=6.860 int=7.082  t=-1.59 d=-0.31 p=0.1234 (n=27)
+  SES     aff=7.143 int=7.437  t=-1.33 d=-0.33 p=0.2038 (n=16)
+  IES     aff=7.284 int=7.637  t=-1.50 d=-0.38 p=0.1542 (n=16)
+  Post    aff=7.115 int=7.405  t=-1.99 d=-0.42 p=0.0588 (n=23)
+  Follow  aff=7.118 int=7.503  t=-3.01 d=-0.63 p=0.0065 (n=23)
+
+################ Beta band ################
+
+---- Strength ----
+  Pre     6.3154 (SEM 0.0881, n=27)
+  SES     6.4532 (SEM 0.0811, n=16)
+  IES     6.6662 (SEM 0.0966, n=16)
+  Post    6.5167 (SEM 0.0943, n=23)
+  Follow  6.5216 (SEM 0.0825, n=23)
+  -- LONGITUDINAL Pre/Post/Follow --
+    means: Pre=6.2988 Post=6.5167 Follow=6.5216 (n=23)
+    Friedman p=0.2598
+    Pre vs Post: t=-2.272 d=-0.474 p=0.0332
+    Pre vs Follow: t=-2.093 d=-0.436 p=0.0481
+    Post vs Follow: t=-0.042 d=-0.009 p=0.9670
+  -- PARADIGM Pre/IES/SES --
+    means: Pre=6.2966 IES=6.6662 SES=6.4532 (n=16)
+    Friedman p=0.0104
+    Pre vs IES: t=-4.260 d=-1.065 p=0.0007
+    Pre vs SES: t=-2.684 d=-0.671 p=0.0170
+    IES vs SES: t=2.675 d=0.669 p=0.0173
+
+---- Clustering ----
+  Pre     0.3346 (SEM 0.0063, n=27)
+  SES     0.3389 (SEM 0.0049, n=16)
+  IES     0.3488 (SEM 0.0073, n=16)
+  Post    0.3414 (SEM 0.0081, n=23)
+  Follow  0.3315 (SEM 0.0046, n=23)
+  -- LONGITUDINAL Pre/Post/Follow --
+    means: Pre=0.3352 Post=0.3414 Follow=0.3315 (n=23)
+    Friedman p=0.8777
+    Pre vs Post: t=-0.685 d=-0.143 p=0.5003
+    Pre vs Follow: t=0.467 d=0.097 p=0.6451
+    Post vs Follow: t=1.043 d=0.218 p=0.3081
+  -- PARADIGM Pre/IES/SES --
+    means: Pre=0.3345 IES=0.3488 SES=0.3389 (n=16)
+    Friedman p=0.5698
+    Pre vs IES: t=-1.869 d=-0.467 p=0.0812
+    Pre vs SES: t=-0.782 d=-0.195 p=0.4466
+    IES vs SES: t=1.530 d=0.383 p=0.1468
+
+---- PathLength ----
+  Pre     3.8957 (SEM 0.0482, n=27)
+  SES     3.8182 (SEM 0.0396, n=16)
+  IES     3.7088 (SEM 0.0522, n=16)
+  Post    3.7715 (SEM 0.0379, n=23)
+  Follow  3.7439 (SEM 0.0455, n=23)
+  -- LONGITUDINAL Pre/Post/Follow --
+    means: Pre=3.9172 Post=3.7715 Follow=3.7439 (n=23)
+    Friedman p=0.2001
+    Pre vs Post: t=2.575 d=0.537 p=0.0173
+    Pre vs Follow: t=2.579 d=0.538 p=0.0171
+    Post vs Follow: t=0.473 d=0.099 p=0.6406
+  -- PARADIGM Pre/IES/SES --
+    means: Pre=3.9026 IES=3.7088 SES=3.8182 (n=16)
+    Friedman p=0.0183
+    Pre vs IES: t=3.988 d=0.997 p=0.0012
+    Pre vs SES: t=1.643 d=0.411 p=0.1212
+    IES vs SES: t=-2.085 d=-0.521 p=0.0546
+
+---- GlobalEff ----
+  Pre     0.3186 (SEM 0.0046, n=27)
+  SES     0.3276 (SEM 0.0048, n=16)
+  IES     0.3363 (SEM 0.0055, n=16)
+  Post    0.3260 (SEM 0.0043, n=23)
+  Follow  0.3310 (SEM 0.0039, n=23)
+  -- LONGITUDINAL Pre/Post/Follow --
+    means: Pre=0.3176 Post=0.3260 Follow=0.3310 (n=23)
+    Friedman p=0.2598
+    Pre vs Post: t=-1.911 d=-0.399 p=0.0691
+    Pre vs Follow: t=-2.826 d=-0.589 p=0.0098
+    Post vs Follow: t=-1.071 d=-0.223 p=0.2959
+  -- PARADIGM Pre/IES/SES --
+    means: Pre=0.3183 IES=0.3363 SES=0.3276 (n=16)
+    Friedman p=0.0010
+    Pre vs IES: t=-4.427 d=-1.107 p=0.0005
+    Pre vs SES: t=-3.211 d=-0.803 p=0.0058
+    IES vs SES: t=2.338 d=0.584 p=0.0337
+
+---- SmallWorld ----
+  Pre     0.9567 (SEM 0.0023, n=27)
+  SES     0.9597 (SEM 0.0031, n=16)
+  IES     0.9610 (SEM 0.0023, n=16)
+  Post    0.9590 (SEM 0.0021, n=23)
+  Follow  0.9631 (SEM 0.0018, n=23)
+  -- LONGITUDINAL Pre/Post/Follow --
+    means: Pre=0.9561 Post=0.9590 Follow=0.9631 (n=23)
+    Friedman p=0.1043
+    Pre vs Post: t=-0.930 d=-0.194 p=0.3626
+    Pre vs Follow: t=-2.282 d=-0.476 p=0.0325
+    Post vs Follow: t=-1.679 d=-0.350 p=0.1073
+  -- PARADIGM Pre/IES/SES --
+    means: Pre=0.9588 IES=0.9610 SES=0.9597 (n=16)
+    Friedman p=0.6456
+    Pre vs IES: t=-0.828 d=-0.207 p=0.4207
+    Pre vs SES: t=-0.351 d=-0.088 p=0.7302
+    IES vs SES: t=0.343 d=0.086 p=0.7365
+
+---- Str_aff ----
+  Pre     6.1277 (SEM 0.1462, n=27)
+  SES     6.2679 (SEM 0.1490, n=16)
+  IES     6.5128 (SEM 0.1902, n=16)
+  Post    6.3199 (SEM 0.1354, n=23)
+  Follow  6.3003 (SEM 0.1179, n=23)
+  -- LONGITUDINAL Pre/Post/Follow --
+    means: Pre=6.0759 Post=6.3199 Follow=6.3003 (n=23)
+    Friedman p=0.4378
+    Pre vs Post: t=-1.412 d=-0.294 p=0.1718
+    Pre vs Follow: t=-1.660 d=-0.346 p=0.1110
+    Post vs Follow: t=0.127 d=0.027 p=0.8998
+  -- PARADIGM Pre/IES/SES --
+    means: Pre=6.1753 IES=6.5128 SES=6.2679 (n=16)
+    Friedman p=0.0681
+    Pre vs IES: t=-2.347 d=-0.587 p=0.0330
+    Pre vs SES: t=-1.183 d=-0.296 p=0.2552
+    IES vs SES: t=1.962 d=0.490 p=0.0686
+
+---- Str_int ----
+  Pre     6.4199 (SEM 0.1126, n=27)
+  SES     6.5349 (SEM 0.1098, n=16)
+  IES     6.8454 (SEM 0.1361, n=16)
+  Post    6.6745 (SEM 0.1183, n=23)
+  Follow  6.6634 (SEM 0.0995, n=23)
+  -- LONGITUDINAL Pre/Post/Follow --
+    means: Pre=6.4256 Post=6.6745 Follow=6.6634 (n=23)
+    Friedman p=0.4987
+    Pre vs Post: t=-1.607 d=-0.335 p=0.1224
+    Pre vs Follow: t=-1.465 d=-0.305 p=0.1572
+    Post vs Follow: t=0.089 d=0.019 p=0.9297
+  -- PARADIGM Pre/IES/SES --
+    means: Pre=6.3297 IES=6.8454 SES=6.5349 (n=16)
+    Friedman p=0.0000
+    Pre vs IES: t=-5.351 d=-1.338 p=0.0001
+    Pre vs SES: t=-2.263 d=-0.566 p=0.0389
+    IES vs SES: t=2.720 d=0.680 p=0.0158
+
+---- Clu_aff ----
+  Pre     0.3414 (SEM 0.0086, n=27)
+  SES     0.3466 (SEM 0.0077, n=16)
+  IES     0.3497 (SEM 0.0086, n=16)
+  Post    0.3421 (SEM 0.0087, n=23)
+  Follow  0.3359 (SEM 0.0055, n=23)
+  -- LONGITUDINAL Pre/Post/Follow --
+    means: Pre=0.3414 Post=0.3421 Follow=0.3359 (n=23)
+    Friedman p=0.8404
+    Pre vs Post: t=-0.062 d=-0.013 p=0.9515
+    Pre vs Follow: t=0.602 d=0.125 p=0.5535
+    Post vs Follow: t=0.625 d=0.130 p=0.5384
+  -- PARADIGM Pre/IES/SES --
+    means: Pre=0.3391 IES=0.3497 SES=0.3466 (n=16)
+    Friedman p=0.7788
+    Pre vs IES: t=-1.329 d=-0.332 p=0.2037
+    Pre vs SES: t=-1.140 d=-0.285 p=0.2723
+    IES vs SES: t=0.499 d=0.125 p=0.6253
+
+---- Clu_int ----
+  Pre     0.3406 (SEM 0.0076, n=27)
+  SES     0.3461 (SEM 0.0061, n=16)
+  IES     0.3633 (SEM 0.0087, n=16)
+  Post    0.3572 (SEM 0.0108, n=23)
+  Follow  0.3421 (SEM 0.0057, n=23)
+  -- LONGITUDINAL Pre/Post/Follow --
+    means: Pre=0.3426 Post=0.3572 Follow=0.3421 (n=23)
+    Friedman p=0.6762
+    Pre vs Post: t=-1.239 d=-0.258 p=0.2283
+    Pre vs Follow: t=0.038 d=0.008 p=0.9700
+    Post vs Follow: t=1.233 d=0.257 p=0.2305
+  -- PARADIGM Pre/IES/SES --
+    means: Pre=0.3418 IES=0.3633 SES=0.3461 (n=16)
+    Friedman p=0.2691
+    Pre vs IES: t=-2.388 d=-0.597 p=0.0306
+    Pre vs SES: t=-0.565 d=-0.141 p=0.5805
+    IES vs SES: t=2.034 d=0.508 p=0.0601
+
+---- Hemisphere strength asymmetry (aff vs int), per condition ----
+  Pre     aff=6.128 int=6.420  t=-1.72 d=-0.33 p=0.0970 (n=27)
+  SES     aff=6.268 int=6.535  t=-1.40 d=-0.35 p=0.1825 (n=16)
+  IES     aff=6.513 int=6.845  t=-1.54 d=-0.39 p=0.1439 (n=16)
+  Post    aff=6.320 int=6.674  t=-2.77 d=-0.58 p=0.0111 (n=23)
+  Follow  aff=6.300 int=6.663  t=-3.03 d=-0.63 p=0.0061 (n=23)
